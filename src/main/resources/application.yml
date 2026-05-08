@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: xestor-incidencias-envio-springai
+  jackson:
+    deserialization:
+      read-unknown-enum-values-using-default-value: true
+  main:
+    web-application-type: none
+  ai:
+    ollama:
+      base-url: http://localhost:11434
+      chat:
+        model: mistral
+        options:
+          temperature: 0
+
+app:
+  tickets:
+    input-path: classpath:incidencias.json
